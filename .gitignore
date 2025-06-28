@@ -1,0 +1,2 @@
+node_modules/
+dictionary/*.json # if you want to keep large JSON out of version control, or commit only samples

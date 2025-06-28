@@ -1,0 +1,14 @@
+{
+    "name": "just-language-backend",
+    "version": "1.0.0",
+    "description": "Static file server for the Just Words prototype app",
+    "main": "src/server.js",
+    "type": "module",
+    "scripts": {
+      "start": "node src/server.js"
+    },
+    "dependencies": {
+      "express": "^4.19.2"
+    }
+  }
+  
