@@ -1,102 +1,16 @@
 <!DOCTYPE html>
 <html lang="en">
-<head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Just Words</title>
-  <!-- Google Fonts: Nunito for playful, modern look (swap to system font if you wish) -->
-  <link href="https://fonts.googleapis.com/css?family=Nunito:400,700&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="style.css" />
-</head>
-<body>
-  <!-- Startup Overlay: Name and Language Selection -->
-  <div id="startup-overlay" class="overlay" role="dialog" aria-modal="true">
-    <div class="overlay-content">
-      <h1>Just Words</h1>
-      <form id="startup-form" autocomplete="off">
-        <label for="user-name">Your Name</label>
-        <input type="text" id="user-name" maxlength="20" required autocomplete="off" />
-        
-        <label for="target-lang">Choose Language</label>
-        <select id="target-lang" required>
-          <option value="">-- Select --</option>
-          <option value="es">Spanish</option>
-          <option value="fr">French</option>
-          <option value="it">Italian</option>
-          <option value="pt">Portuguese</option>
-          <option value="de">German</option>
-          <option value="nl">Dutch</option>
-        </select>
-        <button type="submit" id="startup-continue" disabled>Continue</button>
-      </form>
-    </div>
-  </div>
-  
-  <!-- Home Screen -->
-  <main id="home-screen" class="screen hidden" aria-labelledby="home-greeting">
-    <h2 id="home-greeting"></h2>
-    <button id="play-btn" class="primary">Play</button>
-  </main>
-  
-  <!-- Game Screen -->
-  <main id="game-screen" class="screen hidden" aria-labelledby="quiz-title">
-    <header class="game-header">
-      <button id="home-btn" class="icon" title="Home" aria-label="Home">&#127968;</button>
-      <span id="quiz-title"></span>
-      <button id="settings-btn" class="icon" title="Settings" aria-label="Settings">&#9881;</button>
-    </header>
-    <section id="question-area">
-      <!-- The quiz word and options will be rendered here by JS -->
-    </section>
-  </main>
-  
-  <!-- Settings Overlay -->
-  <div id="settings-overlay" class="overlay hidden" role="dialog" aria-modal="true">
-    <div class="overlay-content">
-      <h2>Settings</h2>
-      <form id="settings-form">
-        <fieldset>
-          <legend>Quiz Direction</legend>
-          <label>
-            <input type="radio" name="direction" value="en-to-tl" checked />
-            English → Target
-          </label>
-          <label>
-            <input type="radio" name="direction" value="tl-to-en" />
-            Target → English
-          </label>
-        </fieldset>
-        <fieldset>
-          <legend>Quiz Mode</legend>
-          <label>
-            <input type="radio" name="mode" value="multiple-choice" checked />
-            Multiple Choice
-          </label>
-          <label>
-            <input type="radio" name="mode" value="flashcard" />
-            Flashcard
-          </label>
-          <label>
-            <input type="radio" name="mode" value="fill-in" />
-            Fill in the Blank
-          </label>
-        </fieldset>
-        <div class="settings-buttons">
-          <button type="button" id="settings-cancel">Back</button>
-          <button type="submit" id="settings-apply" class="primary">Apply</button>
-        </div>
-      </form>
-    </div>
-  </div>
-  
-  <!-- Info Screen -->
-  <div id="info-screen" class="overlay hidden" role="dialog" aria-modal="true">
-    <div class="overlay-content" id="info-content">
-      <!-- Info about the word, translation, definition, examples, forms, synonyms, etc. will be injected here by JS -->
-    </div>
-  </div>
-
-  <!-- JS App -->
-  <script src="app.js"></script>
-</body>
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Just Language</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
 </html>

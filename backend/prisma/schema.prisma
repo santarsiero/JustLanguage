@@ -1,0 +1,246 @@
+// backend/prisma/schema.prisma
+
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "sqlite" // swap to "postgresql" later by changing provider + DATABASE_URL
+  url      = env("DATABASE_URL")
+}
+
+/**
+ * ===========================
+ * Enums
+ * ===========================
+ */
+enum Mode {
+  MC
+  FITB1
+  FITB2
+  FC
+}
+
+enum Difficulty {
+  EASY
+  MEDIUM
+  HARD
+}
+
+enum Result {
+  CORRECT
+  WRONG
+}
+
+enum ReviewStatus {
+  QUEUED
+  DONE
+  SKIPPED
+}
+
+/**
+ * ===========================
+ * Core
+ * ===========================
+ */
+model User {
+  id        String   @id @default(cuid())
+  email     String?  @unique
+  name      String?
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+
+  // Relations
+  wordStats  UserWordStat[]
+  ballStats  UserBallStat[]
+  levelStats UserLevelStat[]
+  answers    AnswerEvent[]
+  reviews    MasteredReview[]
+}
+
+model Level {
+  id           String @id @default(cuid())
+  name         String
+  displayOrder Int
+
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+
+  // Relations
+  balls     Ball[]
+  userStats UserLevelStat[] // <-- add this
+
+  @@index([displayOrder])
+}
+
+model Ball {
+  id           String @id @default(cuid())
+  levelId      String
+  name         String
+  displayOrder Int
+
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+
+  // Relations
+  level     Level          @relation(fields: [levelId], references: [id], onDelete: Cascade)
+  words     Word[]
+  userStats UserBallStat[] // <-- add this
+
+  @@index([levelId])
+  @@index([displayOrder])
+}
+
+model Word {
+  id       String  @id @default(cuid())
+  ballId   String
+  lang     String // "en", "es", etc.
+  text     String // surface form shown in UI
+  lemma    String? // optional normalized form
+  pos      String? // optional part of speech tag
+  metaJson String? // optional JSON (serialize string)
+
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+
+  // Relations
+  ball    Ball             @relation(fields: [ballId], references: [id], onDelete: Cascade)
+  stats   UserWordStat[]
+  answers AnswerEvent[]
+  reviews MasteredReview[]
+
+  @@index([ballId])
+  @@index([lang])
+  @@index([text])
+}
+
+/**
+ * ===========================
+ * Cached Aggregates
+ * ===========================
+ */
+model UserBallStat {
+  id      String @id @default(cuid())
+  userId  String
+  ballId  String
+  percent Int    @default(0) // 0..100 (service clamps)
+
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+
+  // Relations
+  user User @relation(fields: [userId], references: [id], onDelete: Cascade)
+  ball Ball @relation(fields: [ballId], references: [id], onDelete: Cascade)
+
+  @@unique([userId, ballId])
+  @@index([userId])
+  @@index([ballId])
+}
+
+model UserLevelStat {
+  id        String @id @default(cuid())
+  userId    String
+  levelId   String
+  avgPoints Int    @default(0) // 0..100 (service clamps)
+
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+
+  // Relations
+  user  User  @relation(fields: [userId], references: [id], onDelete: Cascade)
+  level Level @relation(fields: [levelId], references: [id], onDelete: Cascade)
+
+  @@unique([userId, levelId])
+  @@index([userId])
+  @@index([levelId])
+}
+
+/**
+ * ===========================
+ * Per-User Word State
+ * ===========================
+ */
+model UserWordStat {
+  id                    String    @id @default(cuid())
+  userId                String
+  wordId                String
+  points                Int       @default(0) // 0..100
+  fcContrib             Int       @default(0) // 0..20 cumulative cap
+  timesSeen             Int       @default(0)
+  timesCorrect          Int       @default(0)
+  streak                Int       @default(0)
+  lastSeenAt            DateTime?
+  lastResult            Result?
+  misspellOverrideCount Int       @default(0)
+
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+
+  // Relations
+  user User @relation(fields: [userId], references: [id], onDelete: Cascade)
+  word Word @relation(fields: [wordId], references: [id], onDelete: Cascade)
+
+  @@unique([userId, wordId])
+  @@index([userId])
+  @@index([wordId])
+}
+
+/**
+ * ===========================
+ * Mastered Review Queue
+ * ===========================
+ */
+model MasteredReview {
+  id          String       @id @default(cuid())
+  userId      String
+  wordId      String
+  scheduledAt DateTime?
+  dueAt       DateTime?
+  status      ReviewStatus @default(QUEUED)
+
+  createdAt DateTime @default(now())
+
+  // Relations
+  user User @relation(fields: [userId], references: [id], onDelete: Cascade)
+  word Word @relation(fields: [wordId], references: [id], onDelete: Cascade)
+
+  @@index([userId, status])
+  @@index([dueAt])
+}
+
+/**
+ * ===========================
+ * Immutable Answer Log
+ * ===========================
+ */
+model AnswerEvent {
+  id               String     @id @default(cuid())
+  userId           String
+  wordId           String
+  mode             Mode
+  difficulty       Difficulty
+  result           Result
+  misspellOverride Boolean    @default(false)
+  clientAnswerId   String? // optional idempotency key
+
+  // deltas & points
+  delta        Int
+  pointsBefore Int
+  pointsAfter  Int
+
+  // aggregates snapshot (for animation + audit)
+  ballPercentBefore Int
+  ballPercentAfter  Int
+  levelAvgBefore    Int
+  levelAvgAfter     Int
+
+  createdAt DateTime @default(now())
+
+  // Relations
+  user User @relation(fields: [userId], references: [id], onDelete: Cascade)
+  word Word @relation(fields: [wordId], references: [id], onDelete: Cascade)
+
+  @@index([userId, createdAt])
+  @@index([wordId, createdAt])
+  @@index([clientAnswerId])
+}

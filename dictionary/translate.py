@@ -4,12 +4,12 @@ import time
 import requests
 
 # ========== CONFIGURATION ==========
-INPUT_FILE = "master_dictionary_with_ids.json"
-OUTPUT_FILE = "google_forms_sv.json"
-ERROR_FILE = "google_forms_errors_sv.json"
-CHECKPOINT_FILE = "google_forms_checkpoint_sv.json"
+INPUT_FILE = "extra_defs_en.json"
+OUTPUT_FILE = "2_google_forms_pt.json"
+ERROR_FILE = "google_forms_errors_pt.json"
+CHECKPOINT_FILE = "google_forms_checkpoint_pt.json"
 API_KEY = os.getenv("GOOGLE_API_KEY")
-TARGET_LANG = "sv"   # "es" for Spanish, "it" for Italian, etc. (lowercase ISO)
+TARGET_LANG = "pt"   # "es" for Spanish, "it" for Italian, etc. (lowercase ISO)
 CHECKPOINT_INTERVAL = 100  # Save every N entries
 
 if not API_KEY:

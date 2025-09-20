@@ -4,12 +4,12 @@ import os
 import time
 
 # ============ CONFIGURATION ============
-INPUT_FILE = "master_dictionary_with_ids.json"
-OUTPUT_FILE = "gpt_words_sv.json"
-ERROR_FILE = "gpt_translation_errors_sv.json"
-CHECKPOINT_FILE = "gpt_checkpoint_sv.json"
+INPUT_FILE = "extra_defs_en.json"
+OUTPUT_FILE = "2_gpt_words_pt.json"
+ERROR_FILE = "gpt_translation_errors_pt.json"
+CHECKPOINT_FILE = "gpt_checkpoint_pt.json"
 MODEL = "gpt-4o"
-TARGET_LANGUAGE = "Swedish"   # e.g., "French", "Italian" for other langs
+TARGET_LANGUAGE = "Portuguese"   # e.g., "French", "Italian" for other langs
 CHECKPOINT_INTERVAL = 25      # Save every N words
 SLEEP = 1                     # seconds between API calls
 

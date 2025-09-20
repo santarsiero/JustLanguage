@@ -1,26 +1,19 @@
-// backend/src/server.js
-import express from 'express';
-import path from 'path';
-import { fileURLToPath } from 'url';
+import express from "express";
+import cors from "cors";
+import dotenv from "dotenv";
+
+dotenv.config();
 
 const app = express();
-const PORT = process.env.PORT || 3000;
+app.use(express.json());
 
-// Fix __dirname in ES modules
-const __filename = fileURLToPath(import.meta.url);
-const __dirname = path.dirname(__filename);
+// --- DEV CORS: permissive so the frontend can talk to the API ---
+app.use(cors({ origin: true })); // reflect request origin
+app.options("*", cors()); // handle preflights
 
-// Serve frontend static files
-app.use(express.static(path.join(__dirname, '../../frontend')));
+app.get("/health", (_req, res) => res.json({ ok: true }));
 
-// Serve dictionary JSON files under /data/
-app.use('/data', express.static(path.join(__dirname, '../../dictionary')));
-
-// Catch-all: serve index.html for SPA routing support
-app.get('*', (req, res) => {
-  res.sendFile(path.join(__dirname, '../../frontend/index.html'));
-});
-
+const PORT = Number(process.env.PORT) || 4000;
 app.listen(PORT, () => {
-  console.log(`Just Words server running at http://localhost:${PORT}`);
+  console.log(`Backend running on http://localhost:${PORT}`);
 });

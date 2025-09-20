@@ -1,0 +1,677 @@
+[
+  {
+    "ballId": 1,
+    "ballName": "Body Parts – Part 1",
+    "wordCount": 70
+  },
+  {
+    "ballId": 2,
+    "ballName": "Body Parts – Part 2",
+    "wordCount": 61
+  },
+  {
+    "ballId": 3,
+    "ballName": "Clothing – Everyday",
+    "wordCount": 112
+  },
+  {
+    "ballId": 4,
+    "ballName": "Clothing – Formal / Accessories",
+    "wordCount": 69
+  },
+  {
+    "ballId": 5,
+    "ballName": "Food – Basics",
+    "wordCount": 77
+  },
+  {
+    "ballId": 6,
+    "ballName": "Food – Fruits & Vegetables",
+    "wordCount": 63
+  },
+  {
+    "ballId": 7,
+    "ballName": "Food – Meats & Proteins",
+    "wordCount": 44
+  },
+  {
+    "ballId": 8,
+    "ballName": "Food – Drinks",
+    "wordCount": 62
+  },
+  {
+    "ballId": 9,
+    "ballName": "Food – Desserts & Snacks",
+    "wordCount": 45
+  },
+  {
+    "ballId": 10,
+    "ballName": "Animals – Pets",
+    "wordCount": 52
+  },
+  {
+    "ballId": 11,
+    "ballName": "Animals – Farm Animals",
+    "wordCount": 46
+  },
+  {
+    "ballId": 12,
+    "ballName": "Animals – Wild Animals",
+    "wordCount": 82
+  },
+  {
+    "ballId": 13,
+    "ballName": "Animals – Sea Creatures",
+    "wordCount": 48
+  },
+  {
+    "ballId": 14,
+    "ballName": "Colors",
+    "wordCount": 66
+  },
+  {
+    "ballId": 15,
+    "ballName": "Shapes",
+    "wordCount": 49
+  },
+  {
+    "ballId": 16,
+    "ballName": "Weather",
+    "wordCount": 75
+  },
+  {
+    "ballId": 17,
+    "ballName": "Nature – Plants & Trees",
+    "wordCount": 72
+  },
+  {
+    "ballId": 18,
+    "ballName": "Nature – Landscapes & Landforms",
+    "wordCount": 82
+  },
+  {
+    "ballId": 19,
+    "ballName": "Nature – Natural Events",
+    "wordCount": 71
+  },
+  {
+    "ballId": 20,
+    "ballName": "Vehicles – Land",
+    "wordCount": 64
+  },
+  {
+    "ballId": 21,
+    "ballName": "Vehicles – Water & Air",
+    "wordCount": 45
+  },
+  {
+    "ballId": 22,
+    "ballName": "Rooms in a House",
+    "wordCount": 35
+  },
+  {
+    "ballId": 23,
+    "ballName": "Furniture & Household Items",
+    "wordCount": 63
+  },
+  {
+    "ballId": 24,
+    "ballName": "Kitchen Items",
+    "wordCount": 77
+  },
+  {
+    "ballId": 25,
+    "ballName": "Bathroom Items",
+    "wordCount": 44
+  },
+  {
+    "ballId": 26,
+    "ballName": "Electronics & Appliances",
+    "wordCount": 68
+  },
+  {
+    "ballId": 27,
+    "ballName": "Tools",
+    "wordCount": 142
+  },
+  {
+    "ballId": 28,
+    "ballName": "School Supplies",
+    "wordCount": 65
+  },
+  {
+    "ballId": 29,
+    "ballName": "Office Items",
+    "wordCount": 69
+  },
+  {
+    "ballId": 30,
+    "ballName": "Places in a City – Common",
+    "wordCount": 56
+  },
+  {
+    "ballId": 31,
+    "ballName": "Places in a City – Government & Specialized Buildings",
+    "wordCount": 75
+  },
+  {
+    "ballId": 32,
+    "ballName": "Buildings & Infrastructure",
+    "wordCount": 131
+  },
+  {
+    "ballId": 33,
+    "ballName": "Countries & Nationalities",
+    "wordCount": 103
+  },
+  {
+    "ballId": 34,
+    "ballName": "Languages",
+    "wordCount": 60
+  },
+  {
+    "ballId": 35,
+    "ballName": "Jobs & Professions – Basic",
+    "wordCount": 272
+  },
+  {
+    "ballId": 36,
+    "ballName": "Jobs & Professions – Specialized",
+    "wordCount": 248
+  },
+  {
+    "ballId": 37,
+    "ballName": "Sports & Games – Common",
+    "wordCount": 92
+  },
+  {
+    "ballId": 38,
+    "ballName": "Sports & Games – Equipment",
+    "wordCount": 57
+  },
+  {
+    "ballId": 39,
+    "ballName": "Hobbies & Activities",
+    "wordCount": 124
+  },
+  {
+    "ballId": 40,
+    "ballName": "Musical Instruments",
+    "wordCount": 69
+  },
+  {
+    "ballId": 41,
+    "ballName": "Technology & Devices",
+    "wordCount": 127
+  },
+  {
+    "ballId": 42,
+    "ballName": "Holidays & Celebrations",
+    "wordCount": 70
+  },
+  {
+    "ballId": 43,
+    "ballName": "Religions & Beliefs",
+    "wordCount": 100
+  },
+  {
+    "ballId": 44,
+    "ballName": "Art & Creativity",
+    "wordCount": 121
+  },
+  {
+    "ballId": 45,
+    "ballName": "Money & Banking Terms",
+    "wordCount": 111
+  },
+  {
+    "ballId": 46,
+    "ballName": "Transportation & Directions",
+    "wordCount": 79
+  },
+  {
+    "ballId": 47,
+    "ballName": "Greetings & Introductions",
+    "wordCount": 85
+  },
+  {
+    "ballId": 48,
+    "ballName": "Saying Goodbye",
+    "wordCount": 48
+  },
+  {
+    "ballId": 49,
+    "ballName": "Asking Questions – Basics",
+    "wordCount": 155
+  },
+  {
+    "ballId": 50,
+    "ballName": "Asking for Help / Clarification",
+    "wordCount": 60
+  },
+  {
+    "ballId": 51,
+    "ballName": "Polite Words & Phrases",
+    "wordCount": 41
+  },
+  {
+    "ballId": 52,
+    "ballName": "Expressing Gratitude",
+    "wordCount": 32
+  },
+  {
+    "ballId": 53,
+    "ballName": "Apologizing & Excusing",
+    "wordCount": 48
+  },
+  {
+    "ballId": 54,
+    "ballName": "Agreeing & Disagreeing",
+    "wordCount": 97
+  },
+  {
+    "ballId": 55,
+    "ballName": "Giving Commands",
+    "wordCount": 130
+  },
+  {
+    "ballId": 56,
+    "ballName": "Making Requests",
+    "wordCount": 67
+  },
+  {
+    "ballId": 57,
+    "ballName": "Giving Opinions",
+    "wordCount": 114
+  },
+  {
+    "ballId": 58,
+    "ballName": "Expressing Feelings",
+    "wordCount": 102
+  },
+  {
+    "ballId": 59,
+    "ballName": "Expressing Wants & Needs",
+    "wordCount": 63
+  },
+  {
+    "ballId": 60,
+    "ballName": "Making Comparisons",
+    "wordCount": 91
+  },
+  {
+    "ballId": 61,
+    "ballName": "Time – Days & Months",
+    "wordCount": 39
+  },
+  {
+    "ballId": 62,
+    "ballName": "Time – Times of Day & Clock",
+    "wordCount": 53
+  },
+  {
+    "ballId": 63,
+    "ballName": "Time – Sequence Words",
+    "wordCount": 101
+  },
+  {
+    "ballId": 64,
+    "ballName": "Time – Frequency Words",
+    "wordCount": 53
+  },
+  {
+    "ballId": 65,
+    "ballName": "Numbers – 1–20",
+    "wordCount": 24
+  },
+  {
+    "ballId": 66,
+    "ballName": "Numbers – 21–100+",
+    "wordCount": 100
+  },
+  {
+    "ballId": 67,
+    "ballName": "Ordinal Numbers",
+    "wordCount": 41
+  },
+  {
+    "ballId": 68,
+    "ballName": "Question Words",
+    "wordCount": 24
+  },
+  {
+    "ballId": 69,
+    "ballName": "Directions & Location Words",
+    "wordCount": 95
+  },
+  {
+    "ballId": 70,
+    "ballName": "Travel Vocabulary – Airports, Hotels",
+    "wordCount": 48
+  },
+  {
+    "ballId": 71,
+    "ballName": "Shopping Vocabulary",
+    "wordCount": 76
+  },
+  {
+    "ballId": 72,
+    "ballName": "Restaurant Vocabulary",
+    "wordCount": 96
+  },
+  {
+    "ballId": 73,
+    "ballName": "Emergency Phrases",
+    "wordCount": 68
+  },
+  {
+    "ballId": 74,
+    "ballName": "Health & Illness Vocabulary",
+    "wordCount": 83
+  },
+  {
+    "ballId": 75,
+    "ballName": "Relationship Words – Family",
+    "wordCount": 60
+  },
+  {
+    "ballId": 76,
+    "ballName": "Relationship Words – Friends & Social",
+    "wordCount": 71
+  },
+  {
+    "ballId": 77,
+    "ballName": "Relationship Words – Romantic",
+    "wordCount": 86
+  },
+  {
+    "ballId": 78,
+    "ballName": "Describing People – Appearance",
+    "wordCount": 82
+  },
+  {
+    "ballId": 79,
+    "ballName": "Describing People – Personality",
+    "wordCount": 63
+  },
+  {
+    "ballId": 80,
+    "ballName": "Common Verbs – Present Tense",
+    "wordCount": 205
+  },
+  {
+    "ballId": 81,
+    "ballName": "Common Verbs – Past Tense",
+    "wordCount": 187
+  },
+  {
+    "ballId": 82,
+    "ballName": "Modal Verbs",
+    "wordCount": 19
+  },
+  {
+    "ballId": 83,
+    "ballName": "Helping Verbs",
+    "wordCount": 48
+  },
+  {
+    "ballId": 84,
+    "ballName": "Pronouns – Personal",
+    "wordCount": 18
+  },
+  {
+    "ballId": 85,
+    "ballName": "Pronouns – Possessive",
+    "wordCount": 13
+  },
+  {
+    "ballId": 86,
+    "ballName": "Adjectives – Basic",
+    "wordCount": 168
+  },
+  {
+    "ballId": 87,
+    "ballName": "Adjectives – Emotions",
+    "wordCount": 78
+  },
+  {
+    "ballId": 88,
+    "ballName": "Adjectives – Physical",
+    "wordCount": 74
+  },
+  {
+    "ballId": 89,
+    "ballName": "Adjectives – Size/Shape",
+    "wordCount": 54
+  },
+  {
+    "ballId": 90,
+    "ballName": "Adverbs – Frequency",
+    "wordCount": 44
+  },
+  {
+    "ballId": 91,
+    "ballName": "Adverbs – Manner",
+    "wordCount": 133
+  },
+  {
+    "ballId": 92,
+    "ballName": "Prepositions – Place",
+    "wordCount": 39
+  },
+  {
+    "ballId": 93,
+    "ballName": "Prepositions – Time",
+    "wordCount": 62
+  },
+  {
+    "ballId": 94,
+    "ballName": "Conjunctions & Connectors",
+    "wordCount": 46
+  },
+  {
+    "ballId": 95,
+    "ballName": "Negation Words",
+    "wordCount": 37
+  },
+  {
+    "ballId": 96,
+    "ballName": "Filler & Softening Words",
+    "wordCount": 52
+  },
+  {
+    "ballId": 97,
+    "ballName": "Slang & Informal Language – Basic",
+    "wordCount": 169
+  },
+  {
+    "ballId": 98,
+    "ballName": "Expressions & Idioms – Common",
+    "wordCount": 97
+  },
+  {
+    "ballId": 99,
+    "ballName": "Phrasal Verbs – Basic",
+    "wordCount": 82
+  },
+  {
+    "ballId": 100,
+    "ballName": "Phrasal Verbs – Motion",
+    "wordCount": 49
+  },
+  {
+    "ballId": 101,
+    "ballName": "Emphasis & Intensifiers",
+    "wordCount": 96
+  },
+  {
+    "ballId": 102,
+    "ballName": "Conversation Fillers & Pauses",
+    "wordCount": 152
+  },
+  {
+    "ballId": 103,
+    "ballName": "Alphabet / Spelling Words",
+    "wordCount": 51
+  },
+  {
+    "ballId": 104,
+    "ballName": "False Friends / Tricky Pairs",
+    "wordCount": 138
+  },
+  {
+    "ballId": 105,
+    "ballName": "Cognates",
+    "wordCount": 1
+  },
+  {
+    "ballId": 106,
+    "ballName": "High-Frequency Words – Starter Pack",
+    "wordCount": 158
+  },
+  {
+    "ballId": 107,
+    "ballName": "High-Frequency Words – Level 2",
+    "wordCount": 184
+  },
+  {
+    "ballId": 108,
+    "ballName": "Low-Frequency but Important Words",
+    "wordCount": 37
+  },
+  {
+    "ballId": 109,
+    "ballName": "Function Words",
+    "wordCount": 134
+  },
+  {
+    "ballId": 110,
+    "ballName": "Starter Pack – Essentials for First Conversations",
+    "wordCount": 55
+  },
+  {
+    "ballId": 111,
+    "ballName": "Review Ball – Recently Learned Words",
+    "wordCount": 53
+  },
+  {
+    "ballId": 112,
+    "ballName": "Mix Ball – Random Practice",
+    "wordCount": 1
+  },
+  {
+    "ballId": 113,
+    "ballName": "Medical Vocabulary – Illnesses, Symptoms, Treatments",
+    "wordCount": 98
+  },
+  {
+    "ballId": 114,
+    "ballName": "Medical Settings – Doctors, Hospitals, Equipment",
+    "wordCount": 84
+  },
+  {
+    "ballId": 115,
+    "ballName": "Parts of Vehicles",
+    "wordCount": 37
+  },
+  {
+    "ballId": 116,
+    "ballName": "Transit Infrastructure",
+    "wordCount": 105
+  },
+  {
+    "ballId": 117,
+    "ballName": "Types of Stores",
+    "wordCount": 39
+  },
+  {
+    "ballId": 118,
+    "ballName": "School Subjects",
+    "wordCount": 141
+  },
+  {
+    "ballId": 119,
+    "ballName": "Cleaning Supplies & Actions",
+    "wordCount": 39
+  },
+  {
+    "ballId": 120,
+    "ballName": "Insects",
+    "wordCount": 60
+  },
+  {
+    "ballId": 121,
+    "ballName": "Baking Tools & Ingredients",
+    "wordCount": 51
+  },
+  {
+    "ballId": 122,
+    "ballName": "Outdoor Activities",
+    "wordCount": 40
+  },
+  {
+    "ballId": 123,
+    "ballName": "Negative Emotions",
+    "wordCount": 61
+  },
+  {
+    "ballId": 124,
+    "ballName": "Positive Emotions",
+    "wordCount": 66
+  },
+  {
+    "ballId": 125,
+    "ballName": "Celebration Vocabulary",
+    "wordCount": 109
+  },
+  {
+    "ballId": 126,
+    "ballName": "Important Verbs – Daily Life",
+    "wordCount": 100
+  },
+  {
+    "ballId": 127,
+    "ballName": "Important Adjectives – Descriptions",
+    "wordCount": 58
+  },
+  {
+    "ballId": 128,
+    "ballName": "Describing Taste & Smell",
+    "wordCount": 53
+  },
+  {
+    "ballId": 129,
+    "ballName": "Measurement & Quantity",
+    "wordCount": 108
+  },
+  {
+    "ballId": 130,
+    "ballName": "Shopping & Payment Actions",
+    "wordCount": 83
+  },
+  {
+    "ballId": 131,
+    "ballName": "Genetics & Evolution",
+    "wordCount": 71
+  },
+  {
+    "ballId": 132,
+    "ballName": "Abstract Concepts & Traits",
+    "wordCount": 82
+  },
+  {
+    "ballId": 133,
+    "ballName": "Politics & Social Issues",
+    "wordCount": 109
+  },
+  {
+    "ballId": 134,
+    "ballName": "Crime & Violence",
+    "wordCount": 55
+  },
+  {
+    "ballId": 135,
+    "ballName": "Publishing & Media",
+    "wordCount": 88
+  }
+]

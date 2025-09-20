@@ -1,0 +1,15 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+@keyframes float {s
+    0% { transform: translateY(0) }
+    50% { transform: translateY(-6px) }
+    100% { transform: translateY(0) }
+  }
+  @keyframes fadeInUp {
+    0% { opacity: 0; transform: translateY(8px) }
+    100% { opacity: 1; transform: translateY(0) }
+  }
+  .float { animation: float 3.2s ease-in-out infinite; }
+  .fade-in-up { animation: fadeInUp .6s ease-out both; }
+  

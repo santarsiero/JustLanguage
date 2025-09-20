@@ -1,13 +1,13 @@
 import json
 
 # ==== CONFIGURATION ====
-LANG_CODE = "sv"  # "es", "it", etc.
+LANG_CODE = "pt"  # "es", "it", etc.
 
 # File name templates (edit these if your pattern is different)
-GPT_FILE = f"gpt_words_{LANG_CODE}.json"
-DEEPL_FILE = f"deepl_definitions_{LANG_CODE}.json"
-GOOGLE_FILE = f"google_forms_{LANG_CODE}.json"
-OUTPUT_FILE = f"dictionary_{LANG_CODE}_final.json"
+GPT_FILE = f"2_gpt_words_{LANG_CODE}.json"
+DEEPL_FILE = f"2_deepl_definitions_{LANG_CODE}.json"
+GOOGLE_FILE = f"2_google_forms_{LANG_CODE}.json"
+OUTPUT_FILE = f"2_dictionary_{LANG_CODE}_final.json"
 
 # ==== LOAD FILES ====
 with open(GPT_FILE, "r", encoding="utf-8") as f:
